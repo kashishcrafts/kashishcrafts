@@ -1,60 +1,40 @@
 # Kashish Kalim Shaikh
 
-Computer Engineering student in Pune, focused on AI security and applied machine learning. I build projects end to end: data pipelines, models, APIs, and the interface on top. I am looking for work where I can test AI systems, break them carefully, and write down what actually holds.
+**AI security and machine learning. Final-year Computer Science Engineering student (Honours in AI/ML), Pune.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kashishcrafts.github.io-10c790?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kashishcrafts.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashishshaikh0001/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kashhiisshhhh_)
+My focus is LLM security and adversarial machine learning. I test AI systems for prompt injection and data leakage, and I build the machine learning behind them. Looking for internships and entry-level roles in AI security.
 
-Live portfolio: **[kashishcrafts.github.io](https://kashishcrafts.github.io/)**
+[Portfolio](https://kashishcrafts.github.io/) | [LinkedIn](https://www.linkedin.com/in/kashishshaikh0001/) | [Email](mailto:ashaikh50304@gmail.com)
 
-## Featured projects
+**Try it:** [get past my prompt-injection guard](https://kashishcrafts.github.io/#lab). It runs in your browser.
 
-Every result below comes from the repository README, where the setup and limitations are written out. Numbers I could not reproduce yet are marked as recorded runs.
+## Security work
 
-| Project | What it does | One result | Live demo |
-| --- | --- | --- | --- |
-| [Veritas AI Fake News Detector](https://github.com/kashishcrafts/Veritas-AI-Fake-News-Detector) | DistilBERT fake news classifier with explanations, a TF-IDF baseline, confusion matrices, and a data leak check. | Leak check found 21% of test rows had an exact text copy in training. Saved DistilBERT scored 99.95% on 2,000 sampled rows vs 98.85% for the TF-IDF baseline. | [Live](https://veritas-ai-fake-news-detector.streamlit.app/) |
-| [Enterprise RAG Assistant](https://github.com/kashishcrafts/enterprise-rag-assistant) | RAG over an HR policy handbook with FAISS, local embeddings, page-level citations, and Gemini answers. | Retrieval hit the expected source 3 of 3 times on the in-repo eval (answer checks need a Gemini key) | [Live](https://enterprise-rag-assistant-system.streamlit.app/) |
-| [Fraud Detection Intelligence Platform](https://github.com/kashishcrafts/Fraud-Detection-Intelligence-Platform) | Random Forest fraud scoring with a FastAPI backend, Streamlit dashboard, PostgreSQL history, and Docker Compose. | 99.95% accuracy and 90% F1 on the Kaggle credit card data (heavily imbalanced, so watch precision and recall) | [Live (demo)](https://fraud-detection-intelligence-platform.streamlit.app/) |
-| [Customer Churn Prediction System](https://github.com/kashishcrafts/Customer-Churn-Prediction-System) | Logistic Regression churn model in a Streamlit app with feature importance, batch scoring, and prediction history. | ROC-AUC 84.29%, accuracy 80.67%, F1 62% | [Live](https://customer-churn-prediction-system-app.streamlit.app/) |
-| [AI Cyber Threat Intelligence Platform](https://github.com/kashishcrafts/AI-Cyber-Threat-Intelligence-Platform) | Intrusion detection on CICIDS2017 with Random Forest and XGBoost. Research paper PDF and notebook are in the repo. | Random Forest 99.79% vs XGBoost 99.70% accuracy on a 200k-flow sample (internal comparison) | — |
-| [rag-security-eval](https://github.com/kashishcrafts/rag-security-eval) | Offline harness that runs 23 prompt injection and jailbreak attacks across six categories against a RAG assistant, then measures four rule-based mitigations. | Compromise rate dropped from 92% to 4% on 25 cases (23 attacks, 2 benign controls), with one documented blind spot | — |
-| [NetSentinel](https://github.com/kashishcrafts/NetSentinel) | Security Operations Center platform: FastAPI, React, PostgreSQL, WebSocket alerts, RBAC, audit log, and an Isolation Forest detection API. | 17 backend tests, with five roles enforced server side | — |
-| [Object Detection Project](https://github.com/kashishcrafts/Object-Detection-Project) | MobileNetV2 transfer learning with TensorFlow and OpenCV, built on a FiftyOne dataset. | Annotated detection outputs and the project report are in the repo | — |
+| Project | Problem | Result |
+| --- | --- | --- |
+| [rag-security-eval](https://github.com/kashishcrafts/rag-security-eval) ([demo](https://kashishcrafts.github.io/#lab)) | How many prompt-injection attacks does a rule-based guard stop, and what does it block by mistake? | On 60 unseen attacks, 28 got through (47%), down from 55 (92%). Normal inputs wrongly blocked fell from 11 of 35 to 0. |
+| [AI Cyber Threat Intelligence](https://github.com/kashishcrafts/AI-Cyber-Threat-Intelligence-Platform) | Can flow statistics alone separate normal traffic from attacks? | Recorded accuracy is 99.79% on a random split. That is likely inflated, so the repo now has a leakage audit. |
+| [NetSentinel](https://github.com/kashishcrafts/NetSentinel) | Give a security analyst one place for alerts, incidents and threat data. | Five roles enforced on the server, an audit log, and 17 backend tests. |
 
-More work: [MentorAI](https://github.com/kashishcrafts/mentorai) (FastAPI + React career mentor with a keyword retrieval library and optional LLM answers), [Healthcare Diagnosis Assistant](https://github.com/kashishcrafts/AI-powered-Healthcare-Diagnosis-Assistant) (synthetic patient pipeline with a FastAPI backend and React frontend), and [all repositories](https://github.com/kashishcrafts?tab=repositories).
+## Machine learning and full-stack work
 
-## Focus
+| Project | Result | Demo |
+| --- | --- | --- |
+| [Veritas AI Fake News Detector](https://github.com/kashishcrafts/Veritas-AI-Fake-News-Detector) | 99.94% accuracy on 1,583 articles with no copy in training. A TF-IDF baseline gets 99.18%. My leak check found that 21% of the original test rows were copies. | |
+| [Fraud Detection Platform](https://github.com/kashishcrafts/Fraud-Detection-Intelligence-Platform) | Precision 93%, recall 88%, F1 90% on the fraud class (recorded run). | [Open](https://fraud-detection-intelligence-platform.streamlit.app/) |
+| [Customer Churn Prediction](https://github.com/kashishcrafts/Customer-Churn-Prediction-System) | ROC-AUC 0.843, precision 64.6%, recall 60.4% on 1,407 customers. | [Open](https://customer-churn-prediction-system-app.streamlit.app/) |
+| [Enterprise RAG Assistant](https://github.com/kashishcrafts/enterprise-rag-assistant) | Answers from an HR handbook with page references. | [Open](https://enterprise-rag-assistant-system.streamlit.app/) |
 
-- AI security: prompt injection, jailbreak testing, LLM red teaming, adversarial machine learning
-- Applied ML: baselines, leak checks, class imbalance, honest reporting
-- Shipping: FastAPI, Streamlit, React, Docker, PostgreSQL
+Hosted demos sleep when idle. Press the wake-up button and allow about a minute.
 
 ## Skills
 
-- Languages: Python, SQL, JavaScript, C/C++, Java
-- ML and data: pandas, scikit-learn, TensorFlow, XGBoost, Jupyter, Plotly
-- Apps and APIs: FastAPI, Streamlit, React, Tailwind CSS, Docker, PostgreSQL, SQLite
-- LLM and retrieval: RAG, FAISS, sentence-transformers, Gemini, prompt injection testing
-- Tools: Git, GitHub Actions, pytest, Linux
-
-## Currently learning
-
-- Adversarial machine learning: evasion and poisoning attacks, and how to measure them
-- LLM red teaming: attack catalogs, scoring, and defenses that are more than string matching
-- Threat detection: from benchmark datasets to messier real traffic
+- **AI security:** prompt injection testing, LLM red teaming, leakage audits, evaluation design
+- **Machine learning:** scikit-learn, XGBoost, TensorFlow, Transformers, pandas
+- **Retrieval:** RAG, FAISS, sentence-transformers, Gemini
+- **Backend and web:** FastAPI, PostgreSQL, SQLite, React, Streamlit
+- **Languages and tools:** Python, SQL, JavaScript, Java, C/C++, Git, Docker, GitHub Actions, pytest, Linux
 
 ## How I work
 
-I would rather show a smaller number I can defend than a large one I cannot. On Veritas I found that a fifth of the test set was duplicated in training, so the README now reports the leak, a baseline, and the original run side by side. On rag-security-eval one attack still gets through the hardened setup, and that case stays in the results.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashishcrafts/kashishcrafts/output/github-contribution-grid-butterfly-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kashishcrafts/kashishcrafts/output/github-contribution-grid-butterfly.svg">
-  <img alt="GitHub contribution grid with butterfly animation" src="https://raw.githubusercontent.com/kashishcrafts/kashishcrafts/output/github-contribution-grid-butterfly.svg">
-</picture>
-
-## Connect
-
-[Portfolio](https://kashishcrafts.github.io/) | [LinkedIn](https://www.linkedin.com/in/kashishshaikh0001/) | [Instagram](https://www.instagram.com/kashhiisshhhh_)
+I would rather show a smaller number I can defend than a large one I cannot. An earlier version of rag-security-eval reported attacks dropping from 92% to 4%. The simulator could see each attack's label, so I withdrew that result and measured it again on attacks the rules had never seen.
