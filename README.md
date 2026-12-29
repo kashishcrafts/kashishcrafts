@@ -39,6 +39,10 @@ I have not published a scan of a real AI model yet. The [console](https://kashis
 
 Hosted demos sleep when idle. Press the wake-up button and allow about a minute.
 
+## Experience
+
+**AISE360**, Full-Stack Web Development Intern, E-Commerce team (10 January to 10 February 2026). Developed responsive UI components using React, managed backend services and database integration, and collaborated on API architecture and Git version control.
+
 ## Skills
 
 - **AI security:** prompt injection testing, LLM red teaming, leakage audits, evaluation design
